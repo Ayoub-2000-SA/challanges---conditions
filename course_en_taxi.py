@@ -8,4 +8,4 @@ elif heure >= 20 or heure <= 6 :
     print(prix+(prix*1/2))
 else :
     print(prix)
-        
+
